@@ -397,7 +397,7 @@ dialog p{text-align:center;font-weight:700;margin-top:12px}
 <div class="shell">
   <aside class="side" aria-label="Navigation">
     <div class="side-logo"><img src="assets/img/leaf-logo.png" alt="Leaf" width="722" height="264"></div>
-    <div class="stat"><b>1.4.7</b><span>Version</span></div>
+    <div class="stat"><b>1.7.4</b><span>Version</span></div>
     <nav class="nav">
       <a href="#accueil" class="on"><svg class="i"><use href="#i-home"/></svg>Accueil</a>
       <a href="#apercu"><svg class="i"><use href="#i-grid"/></svg>Aperçu</a>
@@ -408,7 +408,7 @@ dialog p{text-align:center;font-weight:700;margin-top:12px}
     </nav>
     <div class="mini">
       <b>Leaf pour Windows</b>
-      <small>1.4.7 · 208 Mo</small>
+      <small>1.7.4</small>
       <a class="cta sm js-dl" href="#installer"><svg class="i"><use href="#i-download"/></svg>Télécharger</a>
     </div>
   </aside>
@@ -422,7 +422,7 @@ dialog p{text-align:center;font-weight:700;margin-top:12px}
         <span><i class="k"><svg class="i"><use href="#i-left"/></svg></i><i class="k"><svg class="i"><use href="#i-right"/></svg></i>Naviguer</span>
       </div>
       <div class="ticker">
-        <span class="badge">Nouveau 1.2.0</span>
+        <span class="badge" id="tickBadge">Nouveau 1.7.4</span>
         <div class="track" aria-hidden="true"><div id="tick"></div></div>
       </div>
       <div class="clock" aria-label="Heure"><span id="time">--:--</span><i></i><span id="date">--/--</span></div>
@@ -437,7 +437,7 @@ dialog p{text-align:center;font-weight:700;margin-top:12px}
           <p class="lead">Leaf réunit la <b>Game Boy Advance</b>, la <b>DS</b>, la <b>NES</b>, la <b>Nintendo 64</b>, la <b>GameCube</b> et la <b>Wii</b> dans une seule interface, inspirée du menu Wii U et du HOME de la 3DS. Ton Mii, tes thèmes et tes sauvegardes sont au même endroit.</p>
           <div class="dl">
             <a class="cta big js-dl" href="#installer"><svg class="i"><use href="#i-download"/></svg>Télécharger Leaf</a>
-            <p class="meta">Version 1.4.7 · Windows&nbsp;10 et&nbsp;11, 64&nbsp;bits · 208&nbsp;Mo</p>
+            <p class="meta">Version 1.7.4 · Windows&nbsp;10 et&nbsp;11, 64&nbsp;bits</p>
             <a class="ghost" href="#installer">Comment l'installer</a>
           </div>
         </div>
@@ -504,8 +504,8 @@ dialog p{text-align:center;font-weight:700;margin-top:12px}
         <div class="shead"><h2 class="ptitle">Nouveautés</h2><p>Ce qui a changé, version par version.</p></div>
         <div class="news">
           <article class="now">
-            <span class="badge">Version 1.2.0</span>
-            <h3>Trophées, missions et Boutique</h3>
+            <span class="badge" id="nowBadge">Version 1.7.4</span>
+            <h3 id="nowTitle">La magie de Noël arrive sur Leaf</h3>
             <ul id="nowList"></ul>
           </article>
           <div class="older" id="older"></div>
@@ -516,7 +516,7 @@ dialog p{text-align:center;font-weight:700;margin-top:12px}
       <section id="installer">
         <div class="shead"><h2 class="ptitle">Installer</h2><p>Trois étapes, et tu joues.</p></div>
         <ol class="steps">
-          <li><span class="num">1</span><h3>Télécharge</h3><p>Récupère <b>Leaf-Setup-1.4.7.exe</b> (208 Mo) avec le bouton ci-dessous.</p></li>
+          <li><span class="num">1</span><h3>Télécharge</h3><p>Récupère <b>Leaf-Setup-1.7.4.exe</b> avec le bouton ci-dessous.</p></li>
           <li><span class="num">2</span><h3>Installe</h3><p>Lance le fichier. Si Windows affiche <q>Windows a protégé votre ordinateur</q>, clique sur <q>Informations complémentaires</q> puis <q>Exécuter quand même</q> : l'installeur n'est pas encore signé.</p></li>
           <li><span class="num">3</span><h3>Joue</h3><p>Connecte-toi ou entre en invité, crée ton Mii, et laisse Leaf installer les émulateurs au premier lancement.</p></li>
         </ol>
@@ -526,13 +526,13 @@ dialog p{text-align:center;font-weight:700;margin-top:12px}
             <details><summary>Il me faut une manette ?<svg class="i"><use href="#i-chev"/></svg></summary><p>Non. Tout se fait au clavier et à la souris. Une manette rend juste l'expérience plus console.</p></details>
             <details><summary>Où vont mes sauvegardes ?<svg class="i"><use href="#i-chev"/></svg></summary><p>Celles de la GBA, de la DS, de la NES et de la N64 sont synchronisées avec ton compte. Celles de la GameCube et de la Wii restent dans le dossier de Dolphin, sur ton PC.</p></details>
             <details><summary>Comment je mets à jour ?<svg class="i"><use href="#i-chev"/></svg></summary><p>Tu n'as rien à faire : Leaf récupère la nouvelle version en arrière-plan et l'installe à la fermeture.</p></details>
-            <details><summary>L'installation ne démarre pas ou Windows bloque le fichier<svg class="i"><use href="#i-chev"/></svg></summary><p>Fais un clic droit sur <b>Leaf-Setup-1.4.7.exe</b>, ouvre <q>Propriétés</q>, coche <q>Débloquer</q> en bas si la case est là, puis valide et relance. Si ton antivirus l'a mis en quarantaine, restaure-le : l'installeur n'est pas encore signé, donc certains antivirus se méfient. Si le fichier est incomplet, retélécharge-le. Pour vérifier qu'il n'est pas abîmé, son empreinte SHA-256 doit être : <code style="word-break:break-all">f9964ad1abcd89949c7a5b7fefc824f16c6562b9d4132d4f176aff0d796a26f1</code></p></details>
+            <details><summary>L'installation ne démarre pas ou Windows bloque le fichier<svg class="i"><use href="#i-chev"/></svg></summary><p>Fais un clic droit sur <b>Leaf-Setup-1.7.4.exe</b>, ouvre <q>Propriétés</q>, coche <q>Débloquer</q> en bas si la case est là, puis valide et relance. Si ton antivirus l'a mis en quarantaine, restaure-le : l'installeur n'est pas encore signé, donc certains antivirus se méfient. Si le fichier est incomplet, retélécharge-le.</p></details>
             <details><summary>Pourquoi un deuxième téléchargement au premier lancement ?<svg class="i"><use href="#i-chev"/></svg></summary><p>Les émulateurs (RetroArch et ses cores) pèsent environ 240 Mo. Leaf les récupère sur le serveur officiel de libretro au lieu de les mettre dans l'installeur.</p></details>
           </div>
           <div class="dlbox">
             <img src="assets/img/leaf.png" alt="" width="84" height="84">
             <h3>Leaf pour Windows</h3>
-            <p>Leaf-Setup-1.4.7.exe · 208 Mo</p>
+            <p>Leaf-Setup-1.7.4.exe</p>
             <p>Windows 10 et 11, 64 bits</p>
             <a class="cta big js-dl" href="#installer"><svg class="i"><use href="#i-download"/></svg>Télécharger</a>
           </div>
@@ -542,7 +542,7 @@ dialog p{text-align:center;font-weight:700;margin-top:12px}
 
     <footer>
       <img src="assets/img/leaf.png" alt="" width="28" height="28">
-      <span><b>Leaf 1.4.7</b> · fait par Hyl1a</span>
+      <span><b>Leaf 1.7.4</b> · fait par Hyl1a</span>
       <a href="https://github.com/MohamedZenaidi44">GitHub</a>
       <p class="legal">Leaf est un projet fan, non affilié à Nintendo. Les noms des consoles et des jeux appartiennent à leurs propriétaires.</p>
     </footer>
@@ -558,7 +558,7 @@ dialog p{text-align:center;font-weight:700;margin-top:12px}
 <script>
 {
   /* ── À modifier : lien de l'installeur ── */
-  const DOWNLOAD_URL = 'https://github.com/MohamedZenaidi44/Leaf-web/releases/download/v1.4.7/Leaf-Setup-1.4.7.exe';
+  const DOWNLOAD_URL = 'https://github.com/MohamedZenaidi44/Leaf-web/releases/download/v1.7.4/Leaf-Setup-1.7.4.exe';
 
   const $ = s => document.querySelector(s);
   const $$ = s => [...document.querySelectorAll(s)];
@@ -577,24 +577,30 @@ dialog p{text-align:center;font-weight:700;margin-top:12px}
 
   /* Nouveautés (public/js/data/patchNotes.js) */
   const PATCHES = [
-    ['1.2.0', 'Trophées, missions et Boutique', ['Trophées : tous les jeux, Pokémon Émeraude et Super Mario 64', 'Missions du jour, de la semaine et découvertes, qui rapportent des points', 'Boutique à la place de Media : thèmes de couleurs gratuits, fonds illustrés contre des points', 'La Radio est maintenant dans Réseau']],
-    ['1.1.15', 'Changer de catégorie à la manette', ['L2 et R2 passent de Home à Jeux, Mii, Réseau… (touches à choisir dans Manette)']],
-    ['1.1.14', 'Manette, curseur et jeux 3D plus nets', ['Touches de manette à choisir pour Leaf, GBA, DS, NES et N64', 'Curseur de Leaf : feuille, main ou flèche, à la couleur du thème', 'Bouton de volume à côté du lecteur de musique', 'Anticrénelage et haute résolution pour les jeux N64 et DS']],
-    ['1.1.13', 'Fonds illustrés et captures', ['Six thèmes avec les personnages de tes consoles', 'Des captures pour tous les jeux et toutes les apps', 'Jeux DS en écran horizontal, celui du haut en grand', 'Musique dans le Mii Maker']],
-    ['1.1.12', 'Mii Maker, manettes et thèmes', ['Mii Maker refait, avec les vraies couleurs des Mii et un bouton photo', 'Notification et son quand une manette se connecte', 'Page Thèmes refaite, avec de vrais aperçus du hub', 'Bandeau des nouveautés en haut de l\'écran']],
-    ['1.1.11', 'Fiche de jeu et barre latérale', ['Titre en grand, captures plus grandes, boutons sous la jaquette', 'Plus de vide au-dessus du Mii']],
-    ['1.1.10', 'Les Mii prennent vie', ['Ils clignent des yeux, parlent et changent d\'expression', 'Seule la tête suit le curseur', 'Bras corrigés']],
-    ['1.1.9', 'Mii en 3D partout', ['Vrais Mii 3D sur l\'écran de connexion', 'Ton Mii en pied dans la barre latérale', 'Couleurs des consoles accordées']],
-    ['1.1.8', 'Nouvel écran de connexion', ['Tu restes connecté d\'une fois sur l\'autre', 'Bouton Éteindre à côté de l\'heure']],
-    ['1.1.7', 'PictoChat', ['PictoChat en pixels', 'Nouvel installeur']],
-    ['1.1.6', 'Réglages', ['Affichage, graphismes, interface, audio, fenêtre et raccourcis']]
+    ['1.7.4', 'La magie de Noël arrive sur Leaf', ['Cadeau communautaire : 500 pièces offertes à chaque joueur pour célébrer les 200 Mii créés sur Leaf', 'Événement de Noël : guirlandes lumineuses, flocons, neige et bonshommes de neige dans toute l’interface, quel que soit le thème choisi', 'Ambiance musicale hivernale avec le lecteur de musique spécial Noël', 'Nouveau thème Noël gratuit dans la Boutique', 'Place Mii StreetPass entièrement enneigée en 3D : sapin illuminé, cadeaux, bonshommes de neige, sucres d’orge et guirlandes', 'Nouvelle Boutique inspirée de Tomodachi Life : catégories HD, grille d’articles et cabine d’essayage 3D avec quatre décors saisonniers', 'Noctis rejoint la Boutique derrière son comptoir en 3D', 'La Boutique adapte automatiquement ses couleurs au thème sélectionné', 'Nouvel accueil HOME avec jeux, suivi d’activité et diaporama des captures en jeu', 'Nouvelle barre inférieure avec raccourcis Clair / Sombre et Quitter / Déconnexion', 'Photo de profil personnalisable : Mii 2D avec accessoires ou image personnelle importée', 'Mode clair entièrement repensé, cartes Amis translucides et nouveaux visuels NES et Nintendo GameCube', 'Nouveau launcher au démarrage : Jouer, Mettre à jour, Mettre un pack, Plus d’infos (Discord), la dernière mise à jour et les joueurs connectés. Jouer reste grisé pendant la vérification des mises à jour', 'Packs de ressources (.leafpack) : récupère le Core Assets Pack sur le Discord (« Plus d’infos ») et installe-le avec « Mettre un pack ». Sans pack, Leaf passe en Leaf Free : émulateurs, manette et Paramètres seulement', 'Tes packs se gèrent dans Paramètres, Ressources, et les fichiers .leafpack s’ouvrent directement avec Leaf', 'Ajouter des jeux : les formats acceptés et les manettes compatibles de chaque console', 'Jeux en français quand ils le proposent, et région 3DS automatique : un jeu d’une autre région ne plante plus au lancement', 'Nouveau bouton « Mods & HD » pour la GameCube, la Wii et la 3DS : il ouvre le dossier des packs HD et des mods du jeu', 'Wii : nouvelle manette « Clavier + souris », la souris sert à viser', 'HOME : déplace les tuiles où tu veux, celles que tu retires restent retirées, avec un nouveau son de déplacement. Les jaquettes carrées s’affichent en entier', 'Radio : ajoute tes propres musiques. La musique se met en pause quand tu ouvres une application Windows', 'Messages : date et heure sur chaque message, erreurs affichées et nouveau bouton « Écrire à un ami »', 'Installeur Windows aux couleurs vertes de Leaf']],
+    ['1.7.2', 'Nouvelle Place Mii', ['Place Mii entièrement refaite : nouveau décor en 3D avec balançoires, toboggan, pique-nique et mare, un quartier tout autour et un ciel qui suit l’heure', 'Une musique différente pour chaque heure de la journée, et un bouton pour couper le son', 'Les Mii vivent leur vie : ils discutent entre eux, jouent avec le décor et se souviennent les uns des autres', 'Tes amis et les joueurs croisés passent sur la place avec leurs tenues', 'Clique sur un Mii pour le voir de près, le saluer, le suivre, le déplacer ou le faire partir ; les nouveaux arrivent en parachute', 'Nouveau : Mon Appartement, accessible depuis la Place Mii', 'Nouvelles tenues 3D dans la Boutique', 'La Place Mii est encore en développement : d’autres améliorations arrivent']],
+    ['1.7.1', 'Boutique v2, titres de prestige et profil corrigé', ['Profil : ton Mii en 3D est de nouveau bien centré dans le panneau de droite, au lieu d’être coupé en haut à gauche', 'Nouvelle vitrine Boutique : grand rail d’icônes à gauche, en-tête double pilule et grille de grandes cases carrées illustrées avec contour vert épais et prix centré', 'Titres agrandis avec polices uniques, effets animés pour les rares et 6 nouveaux titres de prestige très rares (jusqu’à 2 500 pièces)', 'Cadres de profil agrandis, arrondis proprement et plus épais', 'Suppression de l’ancien message d’alerte obsolète au démarrage']],
+    ['1.7.0', 'Amis bien habillés', ['Amis : les petits profils montrent le Mii en 3D avec son chapeau et ses accessoires de la Boutique', 'La fiche d’un ami cadre son Mii sur le visage, chapeau compris, au lieu de le montrer trop bas']],
+    ['1.6.9', 'Nouvelles musiques et ambiance Boutique', ['Six nouvelles musiques ajoutées au lecteur du menu', 'La Boutique a maintenant sa propre musique en boucle, qui met automatiquement le lecteur en pause puis le reprend en sortant']],
+    ['1.6.8', 'Chapeaux sur la tête', ['Les chapeaux de la Boutique jamais calés se posent tout seuls sur la tête du Mii, au lieu de rester au milieu du visage']],
+    ['1.6.7', 'La Boutique fait peau neuve', ['Boutique : les rayons en onglets (L1 / R1) et une vitrine par pages, fini la longue liste empilée', 'Un nouveau comptoir en 3D, avec sa caisse, son plateau à pièces et sa sonnette', 'Les Mii parlent : une petite voix lettre par lettre, grave ou aiguë selon le Mii, et leur bouche bouge en rythme. Son volume suit celui des effets']],
+    ['1.6.6', 'Libre comme un Mii', ['Mii Maker, onglet Tenue : réglages cinq fois plus larges. Monte, descends, agrandis ou retourne ton chapeau comme tu veux', 'Tes réglages déjà faits ne bougent pas', 'Des pièces peuvent maintenant t’être offertes : elles arrivent avec une notification']],
+    ['1.6.5', 'Chapeaux bien posés', ['Les chapeaux ajoutés par les packs ne disparaissent plus dans la tête du Mii, ni dans l’aperçu de la Boutique', 'Éditeur de packs : bouton « Placer tous sur la tête » pour caler d’un coup tous les modèles']],
+    ['1.6.4', 'Boutique en ligne', ['De nouveaux chapeaux et accessoires arrivent dans la Boutique sans mise à jour de Leaf', 'Leaf les télécharge au démarrage, puis toutes les 30 minutes']],
+    ['1.6.3', 'Couleurs ravivées', ['Chapeaux et accessoires aux couleurs plus vives et à l’ombrage plus clair, surtout les modèles ajoutés par les packs']],
+    ['1.6.2', 'Règle ta tenue', ['Mii Maker, onglet Tenue : choisis ton chapeau, ton accessoire et ta tenue, et règle leur position, leur taille et leur inclinaison', 'Un seul chapeau à la fois : un modèle ajouté par un pack est un chapeau par défaut, il remplace le précédent', 'Le vendeur garde la même taille quel que soit l’article qu’il te montre, et l’aperçu montre le chapeau en entier', 'Les chapeaux de base sont retirés de la Boutique, sauf la feuille ; leurs points te sont rendus']]
   ];
   const leafImg = '<img src="assets/img/leaf.png" alt="" width="20" height="20">';
+  $('#nowBadge').textContent = 'Version ' + PATCHES[0][0];
+  $('#nowTitle').textContent = PATCHES[0][1];
+  $('#tickBadge').textContent = 'Nouveau ' + PATCHES[0][0];
   $('#nowList').innerHTML = PATCHES[0][2].map(n => '<li>' + leafImg + '<span>' + n + '</span></li>').join('');
   $('#older').innerHTML = PATCHES.slice(1).map(([v, t, notes]) =>
     '<details><summary><b>' + v + '</b><span>' + t + '</span><svg class="i"><use href="#i-chev"/></svg></summary><ul>' + notes.map(n => '<li>' + n + '</li>').join('') + '</ul></details>').join('');
   const tickLine = '<p>' + PATCHES[0][2].map(n => '<span>' + n + '</span>').join(leafImg) + leafImg + '</p>';
   $('#tick').innerHTML = tickLine + tickLine;
+  /* Vitesse du bandeau constante, quelle que soit la longueur des nouveautés */
+  $('#tick').style.animationDuration = Math.max(46, Math.round(PATCHES[0][2].join('').length * 0.2)) + 's';
 
   /* Consoles (desktop/nativeEmulators.js) */
   const CONSOLES = [
